@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nerd Herd IPTV | Streaming, Canais ao Vivo, Filmes e Séries em 4K</title>
+  <title>Nerd Herd IPTV | O Melhor do Streaming em TV Box, Smart TV, Notebooks e Celulares</title>
   <script src="https://cdn.tailwindcss.com"></script>
   <script src="https://unpkg.com/lucide@latest"></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -35,46 +35,38 @@
       background-color: #09090f;
       color: #f8fafc;
     }
-    .glow-purple {
-      box-shadow: 0 0 40px -10px rgba(124, 58, 237, 0.55);
-    }
     .hero-bg {
       background:
-        radial-gradient(circle at 20% 20%, rgba(124, 58, 237, 0.22), transparent 45%),
-        radial-gradient(circle at 80% 30%, rgba(6, 182, 212, 0.18), transparent 45%),
+        radial-gradient(circle at 18% 20%, rgba(124, 58, 237, 0.25), transparent 45%),
+        radial-gradient(circle at 82% 28%, rgba(6, 182, 212, 0.2), transparent 45%),
         linear-gradient(180deg, #09090f 0%, #0d0d17 100%);
     }
   </style>
 </head>
 <body class="antialiased selection:bg-violet-600 selection:text-white">
 
-  <!-- NAVBAR -->
-  <header class="fixed top-0 inset-x-0 z-50 bg-nerd-dark/85 backdrop-blur-md border-b border-nerd-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-      <a href="#" class="flex items-center gap-2.5 group">
-        <div class="w-9 h-9 rounded-lg bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center shadow-lg">
-          <i data-lucide="tv" class="w-5 h-5 text-white"></i>
-        </div>
-        <span class="font-display text-xl font-black tracking-wider bg-gradient-to-r from-white via-violet-200 to-cyan-400 bg-clip-text text-transparent">
-          NERD HERD
-        </span>
+  <!-- TOPO / NAVEGAÇÃO -->
+  <header class="sticky top-0 z-40 bg-nerd-dark/90 backdrop-blur-md border-b border-nerd-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <a href="#inicio" class="flex items-center gap-3">
+        <img src="logo-nerd-herd.jpg" alt="Nerd Herd - O melhor do streaming" class="h-10 w-auto rounded-md object-contain" />
       </a>
 
-      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
-        <a href="#recursos" class="hover:text-cyan-400 transition">Recursos</a>
-        <a href="#catalogo" class="hover:text-cyan-400 transition">Catálogo</a>
+      <nav class="hidden md:flex items-center gap-7 text-sm font-medium text-slate-300">
+        <a href="#inicio" class="hover:text-cyan-400 transition">Página Inicial</a>
+        <a href="#sobre" class="hover:text-cyan-400 transition">Sobre Nós</a>
+        <a href="#cobertura" class="hover:text-cyan-400 transition">Cobertura</a>
         <a href="#planos" class="hover:text-cyan-400 transition">Planos</a>
-        <a href="#revenda" class="hover:text-cyan-400 transition">Revenda</a>
+        <a href="#revenda" class="hover:text-cyan-400 transition">Seja Nosso Revenda</a>
         <a href="#depoimentos" class="hover:text-cyan-400 transition">Depoimentos</a>
-        <a href="#faq" class="hover:text-cyan-400 transition">Dúvidas</a>
       </nav>
 
-      <div class="flex items-center gap-3">
-        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 text-sm font-semibold text-cyan-300 hover:text-cyan-200 px-3 py-2 rounded-lg border border-cyan-500/30 bg-cyan-950/30 transition">
+      <div class="flex items-center gap-2.5">
+        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hidden sm:inline-flex items-center gap-1.5 text-xs font-bold text-cyan-300 hover:text-cyan-200 px-3 py-2 rounded-lg border border-cyan-500/30 bg-cyan-950/30 transition">
           <i data-lucide="sparkles" class="w-4 h-4"></i>
-          Teste Automático
+          Teste Gratuito
         </a>
-        <a href="#planos" class="inline-flex items-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white text-sm font-bold px-4 py-2 rounded-lg transition shadow-md">
+        <a href="#planos" class="inline-flex items-center gap-1.5 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white text-xs sm:text-sm font-bold px-4 py-2 rounded-lg transition">
           <i data-lucide="zap" class="w-4 h-4"></i>
           Assinar Agora
         </a>
@@ -82,320 +74,218 @@
     </div>
   </header>
 
-  <!-- HERO SECTION -->
-  <section class="hero-bg pt-28 pb-20 md:pt-36 md:pb-28 border-b border-nerd-border overflow-hidden">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-950/70 border border-violet-700/50 text-violet-300 text-xs font-semibold mb-6">
-        <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
-        SERVIDORES DEDICADOS ANTI-TRAVAMENTO • 4K ULTRA HD & 60FPS
+  <!-- HERO PRINCIPAL -->
+  <section id="inicio" class="hero-bg pt-14 pb-20 border-b border-nerd-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-4xl mx-auto">
+        <div class="mb-6 flex justify-center">
+          <img src="logo-nerd-herd.jpg" alt="Nerd Herd - O melhor do streaming" class="w-full max-w-md rounded-2xl border border-nerd-border shadow-2xl object-cover" />
+        </div>
+
+        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-violet-950/70 border border-violet-700/50 text-violet-300 text-xs font-semibold mb-5">
+          <span class="w-2 h-2 rounded-full bg-cyan-400 animate-pulse"></span>
+          O MELHOR DO STREAMING • TV BOX, SMART TV, NOTEBOOKS E CELULARES
+        </span>
+
+        <h1 class="text-3xl sm:text-5xl md:text-6xl font-black tracking-tight leading-tight">
+          O Melhor Provedor de Assinatura para
+          <span class="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">
+            TV Box, Smart TV, Notebooks e Celulares
+          </span>
+        </h1>
+
+        <p class="mt-5 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto">
+          Canais ao vivo, filmes, séries e animes com estabilidade para você assistir no celular, notebook, Smart TV ou TV Box, com planos a partir de <strong class="text-white">R$ 30/mês</strong>.
+        </p>
+
+        <!-- 4 DESTAQUES PRINCIPAIS -->
+        <ul class="mt-8 grid sm:grid-cols-2 lg:grid-cols-4 gap-3 text-left max-w-5xl mx-auto text-sm text-slate-200">
+          <li class="bg-nerd-card/90 border border-nerd-border rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span>Transmissão de Vídeo de Alta Qualidade</span>
+          </li>
+          <li class="bg-nerd-card/90 border border-nerd-border rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span>Milhares de Canais HD, UHD e 4K com EPG</span>
+          </li>
+          <li class="bg-nerd-card/90 border border-nerd-border rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span>Milhares de VOD em HD, UHD e 4K</span>
+          </li>
+          <li class="bg-nerd-card/90 border border-nerd-border rounded-xl px-4 py-3 flex items-center gap-2.5">
+            <i data-lucide="check" class="w-4 h-4 text-emerald-400 shrink-0"></i>
+            <span>Suporte ao cliente rápido no WhatsApp</span>
+          </li>
+        </ul>
+
+        <!-- BOTÕES DE AÇÃO -->
+        <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
+          <a href="#planos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold px-8 py-4 rounded-xl text-base transition shadow-lg">
+            <i data-lucide="play" class="w-5 h-5 fill-current"></i>
+            Assinar Agora (A partir de R$ 30)
+          </a>
+          <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cyan-950/60 hover:bg-cyan-900/60 border border-cyan-500/50 text-cyan-200 font-bold px-7 py-4 rounded-xl text-base transition">
+            <i data-lucide="sparkles" class="w-5 h-5 text-cyan-400"></i>
+            Teste Gratuito
+          </a>
+          <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-nerd-card hover:bg-slate-800 border border-nerd-border text-white font-semibold px-6 py-4 rounded-xl text-base transition">
+            <i data-lucide="user-plus" class="w-5 h-5 text-violet-400"></i>
+            Seja Nosso Revenda
+          </a>
+        </div>
       </div>
 
-      <h1 class="text-4xl sm:text-5xl md:text-6xl font-black tracking-tight max-w-4xl mx-auto leading-tight">
-        Todo o Universo Geek, Esportes e Cinema em
-        <span class="bg-gradient-to-r from-violet-400 via-fuchsia-400 to-cyan-400 bg-clip-text text-transparent">
-          Um Só Lugar.
-        </span>
-      </h1>
+      <!-- VITRINE / PRÉVIA DO SISTEMA -->
+      <div id="sobre" class="mt-14 max-w-4xl mx-auto bg-nerd-card border border-nerd-border rounded-2xl p-6 sm:p-8 shadow-2xl">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-5 border-b border-nerd-border">
+          <div>
+            <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Central Nerd Herd</span>
+            <h2 class="text-xl sm:text-2xl font-extrabold text-white mt-1">Tudo pronto para TV Box, Smart TV, Notebook e Celular</h2>
+          </div>
+          <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 text-xs font-bold bg-violet-600/20 hover:bg-violet-600/30 border border-violet-500/40 text-violet-200 px-4 py-2.5 rounded-lg transition shrink-0">
+            <i data-lucide="external-link" class="w-4 h-4"></i>
+            Abrir Teste Automático
+          </a>
+        </div>
 
-      <p class="mt-6 text-base sm:text-lg text-slate-300 max-w-2xl mx-auto leading-relaxed">
-        Mais de <strong class="text-white">2.500 canais ao vivo</strong>, lançamentos do cinema, animes legendados e dublados, séries completas e todos os campeonatos esportivos sem travar.
+        <div class="mt-6 grid sm:grid-cols-3 gap-4 text-sm">
+          <div class="bg-nerd-dark/80 border border-nerd-border rounded-xl p-4">
+            <p class="font-bold text-white">1. Peça ou Gere o Teste</p>
+            <p class="text-slate-400 mt-1.5">Use o link de teste automático ou fale direto no WhatsApp para experimentar antes de assinar.</p>
+          </div>
+          <div class="bg-nerd-dark/80 border border-nerd-border rounded-xl p-4">
+            <p class="font-bold text-white">2. Escolha Seu Plano</p>
+            <p class="text-slate-400 mt-1.5">Planos sem fidelidade a partir de R$ 30/mês com acesso a canais, filmes, séries e animes.</p>
+          </div>
+          <div class="bg-nerd-dark/80 border border-nerd-border rounded-xl p-4">
+            <p class="font-bold text-white">3. Assista Onde Quiser</p>
+            <p class="text-slate-400 mt-1.5">Configure na sua Smart TV, TV Box, notebook ou celular com suporte humano sempre disponível.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COBERTURA NACIONAL -->
+  <section id="cobertura" class="py-16 bg-[#0c0c14] border-b border-nerd-border">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+      <h2 class="text-2xl sm:text-4xl font-extrabold text-white">Cobrimos Todas as Regiões do País</h2>
+      <p class="mt-4 text-sm sm:text-base text-slate-300 max-w-3xl mx-auto leading-relaxed">
+        Oferecemos milhares de canais e conteúdos sob demanda cobrindo <strong class="text-white">Minas Gerais, São Paulo, Rio de Janeiro, Bahia, Paraná, Rio Grande do Sul, Pernambuco, Ceará, Amazonas, Santa Catarina</strong> e diversas outras regiões do Brasil.
       </p>
 
-      <div class="mt-9 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#planos" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:scale-[1.02] text-white font-bold px-8 py-4 rounded-xl text-base transition glow-purple">
-          <i data-lucide="play" class="w-5 h-5 fill-current"></i>
-          Ver Planos a partir de R$ 30
-        </a>
-        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-cyan-950/50 hover:bg-cyan-900/50 border border-cyan-500/50 text-cyan-200 font-bold px-7 py-4 rounded-xl text-base transition">
-          <i data-lucide="bot" class="w-5 h-5 text-cyan-400"></i>
-          Gerar Teste Automático
-        </a>
-        <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-violet-950/50 hover:bg-violet-900/50 border border-violet-500/50 text-violet-200 font-bold px-6 py-4 rounded-xl text-base transition">
-          <i data-lucide="user-plus" class="w-5 h-5 text-violet-400"></i>
-          Seja Revenda
-        </a>
-      </div>
-
-      <div class="mt-14 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-4xl mx-auto">
-        <div class="bg-nerd-card/80 border border-nerd-border rounded-xl p-4">
-          <p class="text-2xl sm:text-3xl font-black text-white">+2.500</p>
-          <p class="text-xs text-slate-400 mt-1">Canais Abertos e Fechados</p>
-        </div>
-        <div class="bg-nerd-card/80 border border-nerd-border rounded-xl p-4">
-          <p class="text-2xl sm:text-3xl font-black text-cyan-400">+45.000</p>
-          <p class="text-xs text-slate-400 mt-1">Filmes, Séries e Animes</p>
-        </div>
-        <div class="bg-nerd-card/80 border border-nerd-border rounded-xl p-4">
-          <p class="text-2xl sm:text-3xl font-black text-violet-400">99.9%</p>
-          <p class="text-xs text-slate-400 mt-1">Uptime com Rota CDN</p>
-        </div>
-        <div class="bg-nerd-card/80 border border-nerd-border rounded-xl p-4">
-          <p class="text-2xl sm:text-3xl font-black text-emerald-400">Na Hora</p>
-          <p class="text-xs text-slate-400 mt-1">Teste e Cadastro Auto</p>
-        </div>
+      <!-- FAIXA DE CATEGORIAS -->
+      <div class="mt-10 flex flex-wrap items-center justify-center gap-3">
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-slate-200 uppercase">Canais Ao Vivo & EPG</span>
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-cyan-300 uppercase">Filmes & Lançamentos</span>
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-violet-300 uppercase">Séries Completas</span>
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-fuchsia-300 uppercase">Animes & Cultura Geek</span>
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-amber-300 uppercase">Esportes & Campeonatos</span>
+        <span class="px-4 py-2 rounded-lg bg-nerd-card border border-nerd-border text-xs font-bold tracking-wider text-emerald-300 uppercase">Infantil & Família</span>
       </div>
     </div>
   </section>
 
-  <!-- RECURSOS -->
-  <section id="recursos" class="py-20 border-b border-nerd-border">
+  <!-- PLANOS A PARTIR DE R$ 30 -->
+  <section id="planos" class="py-20 border-b border-nerd-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest">Tecnologia Nerd Herd</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Feito para quem não aceita buffering na hora da luta ou do boss final</h2>
-      </div>
-
-      <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 hover:border-violet-500/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-violet-600/20 text-violet-400 flex items-center justify-center mb-4">
-            <i data-lucide="cpu" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-lg font-bold mb-2">Sistema Anti-Travamento P2P/CDN</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Servidores balanceados no Brasil com baixa latência, garantindo transmissão fluida até em horários de pico e finais de campeonato.
-          </p>
-        </div>
-
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 hover:border-cyan-500/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-cyan-600/20 text-cyan-400 flex items-center justify-center mb-4">
-            <i data-lucide="monitor-smartphone" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-lg font-bold mb-2">Assista em Qualquer Tela</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Compatível com Smart TV (Samsung, LG, Android TV), TV Box, Fire Stick, Celular Android/iOS, Computador e Chromecast.
-          </p>
-        </div>
-
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 hover:border-fuchsia-500/60 transition">
-          <div class="w-12 h-12 rounded-xl bg-fuchsia-600/20 text-fuchsia-400 flex items-center justify-center mb-4">
-            <i data-lucide="sparkles" class="w-6 h-6"></i>
-          </div>
-          <h3 class="text-lg font-bold mb-2">Catálogo Geek & Atualização Diária</h3>
-          <p class="text-sm text-slate-400 leading-relaxed">
-            Animes da temporada, sagas completas, documentários tech, canais de e-Sports, Premiere, Combate, HBO, Telecine e muito mais.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CATÁLOGO -->
-  <section id="catalogo" class="py-20 bg-[#0c0c14] border-b border-nerd-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
-        <div>
-          <span class="text-violet-400 text-xs font-bold uppercase tracking-widest">Conteúdo Ilimitado</span>
-          <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">O que você encontra na Nerd Herd</h2>
-        </div>
-        <p class="text-sm text-slate-400 max-w-md">
-          Guia de programação (EPG) completo, opção de áudio dual/legendado e qualidade SD, HD, Full HD e 4K.
-        </p>
-      </div>
-
-      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="px-2.5 py-1 text-xs font-bold rounded bg-violet-600/20 text-violet-300">AO VIVO</span>
-            <i data-lucide="trophy" class="w-5 h-5 text-amber-400"></i>
-          </div>
-          <h3 class="font-bold text-lg">Esportes & Pay-Per-View</h3>
-          <p class="text-sm text-slate-400 mt-2">Brasileirão, Champions League, NBA, NFL, UFC, Fórmula 1, ESPN, SporTV e Premiere.</p>
-        </div>
-
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="px-2.5 py-1 text-xs font-bold rounded bg-cyan-600/20 text-cyan-300">ON DEMAND</span>
-            <i data-lucide="film" class="w-5 h-5 text-cyan-400"></i>
-          </div>
-          <h3 class="font-bold text-lg">Filmes Recém-Saídos</h3>
-          <p class="text-sm text-slate-400 mt-2">Lançamentos do cinema e catálogos completos de ação, ficção científica, terror e clássicos cult.</p>
-        </div>
-
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="px-2.5 py-1 text-xs font-bold rounded bg-fuchsia-600/20 text-fuchsia-300">OTAKU & GEEK</span>
-            <i data-lucide="gamepad-2" class="w-5 h-5 text-fuchsia-400"></i>
-          </div>
-          <h3 class="font-bold text-lg">Animes & Séries</h3>
-          <p class="text-sm text-slate-400 mt-2">Episódios semanais atualizados, doramas, séries exclusivas dos maiores streamings e desenhos retrô.</p>
-        </div>
-
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-5">
-          <div class="flex items-center justify-between mb-3">
-            <span class="px-2.5 py-1 text-xs font-bold rounded bg-emerald-600/20 text-emerald-300">FAMÍLIA</span>
-            <i data-lucide="shield-check" class="w-5 h-5 text-emerald-400"></i>
-          </div>
-          <h3 class="font-bold text-lg">Canais Infantis & Variedades</h3>
-          <p class="text-sm text-slate-400 mt-2">Canais infantis, documentários Discovery/NatGeo, notícias 24h e controle parental com senha.</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- PLANOS -->
-  <section id="planos" class="py-24 border-b border-nerd-border">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-2xl mx-auto mb-16">
-        <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest">Sem Fidelidade • Cancele Quando Quiser</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Escolha seu Plano Nerd Herd</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Planos Nerd Herd</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Assinaturas a partir de R$ 30</h2>
         <p class="text-slate-400 mt-3 text-sm sm:text-base">
-          Quer experimentar antes? Gere seu <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="text-cyan-400 underline font-semibold hover:text-cyan-300">teste automático agora</a> ou assine direto pelo WhatsApp.
+          Escolha o plano ideal para o seu uso e finalize o atendimento direto pelo WhatsApp.
         </p>
       </div>
 
-      <div class="grid lg:grid-cols-3 gap-8 items-stretch max-w-6xl mx-auto">
+      <div class="grid lg:grid-cols-3 gap-8 max-w-6xl mx-auto items-stretch">
         <div class="bg-nerd-card border border-nerd-border rounded-2xl p-8 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="text-sm font-bold uppercase tracking-wider text-slate-400">Player One</span>
-              <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300">Mensal</span>
-            </div>
-            <div class="mt-5 flex items-baseline gap-1">
-              <span class="text-lg text-slate-400 font-semibold">R$</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-slate-400">Mensal • 1 Tela</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Plano Essencial</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-base text-slate-400 font-semibold">R$</span>
               <span class="text-5xl font-black text-white">30</span>
               <span class="text-slate-400 text-sm">/mês</span>
             </div>
-            <p class="text-xs text-slate-400 mt-2">Ideal para testar e curtir sem compromisso.</p>
-
-            <ul class="mt-7 space-y-3.5 text-sm text-slate-300">
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span><strong>1 Tela</strong> simultânea</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>+2.500 Canais SD / HD / FHD / 4K</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>+45.000 Filmes, Séries e Animes</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>Guia de Programação (EPG)</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>Suporte rápido via WhatsApp</span>
-              </li>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>1 tela simultânea</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Canais ao vivo, filmes, séries e animes</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Compatível com TV Box, Smart TV, PC e celular</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Suporte via WhatsApp</span></li>
             </ul>
           </div>
-
-          <button onclick="selecionarPlano('Player One (Mensal)', 'R$ 30,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
-            Assinar Plano Mensal
+          <button onclick="abrirCheckout('Plano Essencial (Mensal)', 'R$ 30,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+            Assinar por R$ 30/mês
           </button>
         </div>
 
-        <div class="bg-gradient-to-b from-[#19152e] to-nerd-card border-2 border-violet-500 rounded-2xl p-8 flex flex-col justify-between relative glow-purple">
-          <div class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-cyan-500 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1 rounded-full shadow">
-            Mais Escolhido pela Galera
-          </div>
-
+        <div class="bg-gradient-to-b from-[#19152e] to-nerd-card border-2 border-violet-500 rounded-2xl p-8 flex flex-col justify-between relative">
+          <span class="absolute -top-3.5 left-1/2 -translate-x-1/2 bg-gradient-to-r from-violet-600 to-cyan-500 text-white text-xs font-extrabold uppercase tracking-wider px-4 py-1 rounded-full">
+            Mais Escolhido
+          </span>
           <div>
-            <div class="flex items-center justify-between">
-              <span class="text-sm font-bold uppercase tracking-wider text-violet-300">Co-Op Mode</span>
-              <span class="text-xs px-2.5 py-1 rounded-full bg-violet-950 text-violet-300 border border-violet-700">Trimestral</span>
-            </div>
-            <div class="mt-5 flex items-baseline gap-1">
-              <span class="text-lg text-slate-400 font-semibold">R$</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-violet-300">Trimestral • 2 Telas</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Plano Nerd Herd Duo</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-base text-slate-400 font-semibold">R$</span>
               <span class="text-5xl font-black text-white">79</span>
               <span class="text-slate-400 text-sm">/3 meses</span>
             </div>
-            <p class="text-xs text-emerald-400 font-medium mt-2">Sai por apenas R$ 26,33/mês (Economize R$ 11)</p>
-
-            <ul class="mt-7 space-y-3.5 text-sm text-slate-200">
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-violet-400 shrink-0"></i>
-                <span><strong>2 Telas</strong> simultâneas</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-violet-400 shrink-0"></i>
-                <span>Todos os Canais 4K & Esportes PPV</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-violet-400 shrink-0"></i>
-                <span>Catálogo VOD completo + Pedidos de Filmes</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-violet-400 shrink-0"></i>
-                <span>Rota CDN Prioritária Anti-Trava</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-violet-400 shrink-0"></i>
-                <span>Suporte VIP 7 dias por semana</span>
-              </li>
+            <ul class="mt-6 space-y-3 text-sm text-slate-200">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-violet-400"></i><span>2 telas simultâneas</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-violet-400"></i><span>Canais ao vivo + catálogo completo sob demanda</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-violet-400"></i><span>Ideal para dividir em casa ou usar em dois aparelhos</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-violet-400"></i><span>Atendimento rápido no WhatsApp</span></li>
             </ul>
           </div>
-
-          <button onclick="selecionarPlano('Co-Op Mode (Trimestral)', 'R$ 79,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold text-sm transition shadow-lg">
-            Assinar Plano Trimestral
+          <button onclick="abrirCheckout('Plano Nerd Herd Duo (Trimestral)', 'R$ 79,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold text-sm transition">
+            Assinar Trimestral
           </button>
         </div>
 
         <div class="bg-nerd-card border border-nerd-border rounded-2xl p-8 flex flex-col justify-between">
           <div>
-            <div class="flex items-center justify-between">
-              <span class="text-sm font-bold uppercase tracking-wider text-cyan-400">Guild Master</span>
-              <span class="text-xs px-2.5 py-1 rounded-full bg-slate-800 text-slate-300">Semestral</span>
-            </div>
-            <div class="mt-5 flex items-baseline gap-1">
-              <span class="text-lg text-slate-400 font-semibold">R$</span>
+            <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Semestral • 3 Telas</span>
+            <h3 class="text-xl font-extrabold text-white mt-1">Plano Herd Completa</h3>
+            <div class="mt-4 flex items-baseline gap-1">
+              <span class="text-base text-slate-400 font-semibold">R$</span>
               <span class="text-5xl font-black text-white">149</span>
               <span class="text-slate-400 text-sm">/6 meses</span>
             </div>
-            <p class="text-xs text-emerald-400 font-medium mt-2">Sai por apenas R$ 24,83/mês (Melhor Custo-Benefício)</p>
-
-            <ul class="mt-7 space-y-3.5 text-sm text-slate-300">
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span><strong>3 Telas</strong> simultâneas</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>+2.500 Canais SD / HD / FHD / 4K</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>+45.000 Filmes, Séries e Animes</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>Aplicativo próprio para Android/TV Box</span>
-              </li>
-              <li class="flex items-center gap-2.5">
-                <i data-lucide="check-circle-2" class="w-4 h-4 text-cyan-400 shrink-0"></i>
-                <span>Instalação assistida remota grátis</span>
-              </li>
+            <ul class="mt-6 space-y-3 text-sm text-slate-300">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>3 telas simultâneas</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Acesso completo a canais, filmes, séries e animes</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Melhor economia para quem assina por 6 meses</span></li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="w-4 h-4 text-cyan-400"></i><span>Suporte dedicado via WhatsApp</span></li>
             </ul>
           </div>
-
-          <button onclick="selecionarPlano('Guild Master (Semestral)', 'R$ 149,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
-            Assinar Plano Semestral
+          <button onclick="abrirCheckout('Plano Herd Completa (Semestral)', 'R$ 149,00')" class="mt-8 w-full py-3.5 px-5 rounded-xl bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-bold text-sm transition">
+            Assinar Semestral
           </button>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- CADASTRO DE REVENDA -->
-  <section id="revenda" class="py-20 bg-[#0d0d17] border-b border-nerd-border">
+  <!-- SEJA NOSSO REVENDA -->
+  <section id="revenda" class="py-16 bg-[#0c0c14] border-b border-nerd-border">
     <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="bg-nerd-card border border-violet-500/40 rounded-2xl p-8 md:p-10 flex flex-col md:flex-row items-center justify-between gap-8 glow-purple">
-        <div class="max-w-xl">
-          <span class="text-xs font-bold uppercase tracking-widest text-violet-400">Programa de Parceiros Nerd Herd</span>
-          <h2 class="text-2xl sm:text-3xl font-extrabold mt-2">Quer lucrar revendendo IPTV?</h2>
-          <p class="text-sm sm:text-base text-slate-300 mt-3 leading-relaxed">
-            Cadastre-se no painel de revenda com liberação automática, crie testes na hora para seus clientes e tenha suporte direto para escalar suas vendas.
+      <div class="bg-nerd-card border border-violet-500/40 rounded-2xl p-8 flex flex-col md:flex-row items-center justify-between gap-6">
+        <div>
+          <span class="text-xs font-bold uppercase tracking-widest text-violet-400">Seja Nosso Revenda</span>
+          <h2 class="text-2xl sm:text-3xl font-extrabold text-white mt-1">Monte sua revenda com a Nerd Herd</h2>
+          <p class="text-sm text-slate-300 mt-2 max-w-xl">
+            Cadastre-se pelo link de revenda para começar a trabalhar com o painel e gerenciar testes e clientes.
           </p>
         </div>
-        <div class="flex flex-col sm:flex-row md:flex-col gap-3 w-full md:w-auto shrink-0">
-          <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold px-6 py-3.5 rounded-xl text-sm transition shadow-lg">
+        <div class="flex flex-col sm:flex-row gap-3 shrink-0 w-full md:w-auto">
+          <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold px-6 py-3.5 rounded-xl text-sm transition">
             <i data-lucide="user-plus" class="w-4 h-4"></i>
-            Cadastrar Revenda Agora
+            Cadastrar Revenda
           </a>
-          <a href="https://wa.me/5531920018414?text=Ol%C3%A1!%20Quero%20saber%20mais%20sobre%20a%20revenda%20Nerd%20Herd%20IPTV" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-slate-200 font-semibold px-6 py-3 rounded-xl text-xs transition">
+          <a href="https://wa.me/5531920018414?text=Ol%C3%A1!%20Quero%20falar%20sobre%20revenda%20na%20Nerd%20Herd" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-slate-800 hover:bg-slate-700 border border-slate-700 text-white font-semibold px-5 py-3.5 rounded-xl text-sm transition">
             <i data-lucide="message-circle" class="w-4 h-4 text-emerald-400"></i>
-            Falar sobre Revenda no WhatsApp
+            WhatsApp
           </a>
         </div>
       </div>
@@ -403,184 +293,106 @@
   </section>
 
   <!-- DEPOIMENTOS -->
-  <section id="depoimentos" class="py-24 bg-[#0c0c14] border-b border-nerd-border">
+  <section id="depoimentos" class="py-20 border-b border-nerd-border">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-2xl mx-auto mb-14">
-        <span class="text-violet-400 text-xs font-bold uppercase tracking-widest">Avaliação 4.9/5 dos Assinantes</span>
-        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">O que a comunidade Nerd Herd diz</h2>
+        <span class="text-xs font-bold uppercase tracking-widest text-cyan-400">Depoimentos</span>
+        <h2 class="text-3xl sm:text-4xl font-extrabold mt-2">Quem usa a Nerd Herd recomenda</h2>
       </div>
 
       <div class="grid md:grid-cols-3 gap-6">
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-1 text-amber-400 mb-4">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-            </div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              "Já testei uns 5 serviços diferentes e todos travavam em dia de jogo da Champions ou UFC. Na Nerd Herd roda liso em 4K na minha TV LG. Pago R$ 30 feliz da vida."
-            </p>
+        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6">
+          <div class="flex gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
           </div>
-          <div class="mt-6 pt-4 border-t border-nerd-border flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-violet-600/30 border border-violet-500 flex items-center justify-center font-bold text-violet-300">
-              RM
-            </div>
-            <div>
-              <p class="text-sm font-bold text-white">Rafael Mendes</p>
-              <p class="text-xs text-slate-400">Assinante há 8 meses • Belo Horizonte, MG</p>
-            </div>
-          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            "Uso na Smart TV da sala e no celular. O plano de R$ 30 encaixa fácil no orçamento e o atendimento no WhatsApp é rápido."
+          </p>
+          <p class="text-sm font-bold text-white mt-4">Diego Almeida • Belo Horizonte, MG</p>
         </div>
 
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-1 text-amber-400 mb-4">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-            </div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              "O catálogo de animes e séries sci-fi é absurdo! Pedi um filme clássico no suporte e no dia seguinte já estava disponível na plataforma. Atendimento nota 10."
-            </p>
+        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6">
+          <div class="flex gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
           </div>
-          <div class="mt-6 pt-4 border-t border-nerd-border flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-cyan-600/30 border border-cyan-500 flex items-center justify-center font-bold text-cyan-300">
-              CA
-            </div>
-            <div>
-              <p class="text-sm font-bold text-white">Camila Andrade</p>
-              <p class="text-xs text-slate-400">Plano Co-Op Mode • Curitiba, PR</p>
-            </div>
-          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            "Testei primeiro pelo link de teste grátis e depois fechei o plano. Muita opção de filmes, séries, animes e canais ao vivo."
+          </p>
+          <p class="text-sm font-bold text-white mt-4">Patricia Souza • Contagem, MG</p>
         </div>
 
-        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6 flex flex-col justify-between">
-          <div>
-            <div class="flex items-center gap-1 text-amber-400 mb-4">
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-              <i data-lucide="star" class="w-4 h-4 fill-current"></i>
-            </div>
-            <p class="text-sm text-slate-300 leading-relaxed">
-              "Cancelei três assinaturas de streaming que estavam pesando no bolso e fiquei só com o plano semestral da Nerd Herd. Uso na TV da sala e no celular no trabalho."
-            </p>
+        <div class="bg-nerd-card border border-nerd-border rounded-2xl p-6">
+          <div class="flex gap-1 text-amber-400 mb-3">
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
+            <i data-lucide="star" class="w-4 h-4 fill-current"></i>
           </div>
-          <div class="mt-6 pt-4 border-t border-nerd-border flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-fuchsia-600/30 border border-fuchsia-500 flex items-center justify-center font-bold text-fuchsia-300">
-              LT
-            </div>
-            <div>
-              <p class="text-sm font-bold text-white">Lucas Teixeira</p>
-              <p class="text-xs text-slate-400">Plano Guild Master • São Paulo, SP</p>
-            </div>
-          </div>
+          <p class="text-sm text-slate-300 leading-relaxed">
+            "Funciona bem tanto no notebook quanto na TV Box. Bem prático para assistir no dia a dia sem complicação."
+          </p>
+          <p class="text-sm font-bold text-white mt-4">Bruno Ferreira • São Paulo, SP</p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FAQ -->
-  <section id="faq" class="py-20 border-b border-nerd-border">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-12">
-        <h2 class="text-3xl font-extrabold">Perguntas Frequentes</h2>
-      </div>
-
-      <div class="space-y-4">
-        <details class="group bg-nerd-card border border-nerd-border rounded-xl p-5" open>
-          <summary class="flex items-center justify-between font-bold cursor-pointer list-none">
-            <span>Como funciona o Teste Automático?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3 leading-relaxed">
-            Basta clicar em <strong>Gerar Teste Automático</strong>, preencher seus dados na página de teste e receber o acesso na hora para experimentar canais, filmes, séries e animes antes de assinar.
-          </p>
-        </details>
-
-        <details class="group bg-nerd-card border border-nerd-border rounded-xl p-5">
-          <summary class="flex items-center justify-between font-bold cursor-pointer list-none">
-            <span>Como faço para me cadastrar como revenda?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3 leading-relaxed">
-            Clique em <strong>Seja Revenda</strong> ou <strong>Cadastrar Revenda Agora</strong> para abrir o formulário de cadastro automático e criar sua conta no painel.
-          </p>
-        </details>
-
-        <details class="group bg-nerd-card border border-nerd-border rounded-xl p-5">
-          <summary class="flex items-center justify-between font-bold cursor-pointer list-none">
-            <span>Qual velocidade de internet eu preciso?</span>
-            <i data-lucide="chevron-down" class="w-5 h-5 text-slate-400 group-open:rotate-180 transition"></i>
-          </summary>
-          <p class="text-sm text-slate-400 mt-3 leading-relaxed">
-            Recomendamos a partir de 15 Mbps para canais HD/Full HD e 35 Mbps ou mais para conteúdos em 4K Ultra HD sem engasgos.
-          </p>
-        </details>
-      </div>
-    </div>
-  </section>
-
-  <!-- FOOTER -->
-  <footer class="py-12 bg-nerd-dark text-slate-400 text-sm">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-2.5">
-        <div class="w-8 h-8 rounded-lg bg-gradient-to-br from-violet-600 to-cyan-500 flex items-center justify-center">
-          <i data-lucide="tv" class="w-4 h-4 text-white"></i>
-        </div>
+  <!-- RODAPÉ -->
+  <footer class="py-10 bg-nerd-dark text-slate-400 text-sm">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img src="logo-nerd-herd.jpg" alt="Nerd Herd - O melhor do streaming" class="h-8 w-auto rounded object-contain" />
         <span class="font-display font-bold text-white tracking-wider">NERD HERD IPTV</span>
       </div>
-      <p class="text-xs text-slate-500 text-center">
-        © 2026 Nerd Herd Streaming. Todos os direitos reservados. Suporte diário das 08h às 23h.
-      </p>
-      <div class="flex flex-wrap gap-5 text-xs">
-        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Teste Automático</a>
-        <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hover:text-violet-400 transition">Cadastro Revenda</a>
-        <a href="#planos" class="hover:text-white transition">Planos</a>
-        <a href="#depoimentos" class="hover:text-white transition">Depoimentos</a>
+      <div class="flex flex-wrap items-center gap-5 text-xs">
+        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hover:text-cyan-400 transition">Teste Gratuito</a>
+        <a href="https://alerquina.appm.live/r/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="hover:text-violet-400 transition">Seja Nosso Revenda</a>
+        <a href="https://wa.me/5531920018414" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">WhatsApp (31) 92001-8414</a>
       </div>
     </div>
   </footer>
 
-  <!-- MODAL DE CHECKOUT RÁPIDO -->
-  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
-    <div class="bg-nerd-card border border-violet-500/50 rounded-2xl max-w-md w-full p-6 relative shadow-2xl">
-      <button onclick="fecharModal()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
+  <!-- BOTÃO FLUTUANTE WHATSAPP -->
+  <a href="https://wa.me/5531920018414?text=Ol%C3%A1!%20Vim%20pela%20p%C3%A1gina%20da%20Nerd%20Herd%20IPTV" target="_blank" rel="noopener noreferrer" aria-label="Falar no WhatsApp" class="fixed bottom-5 right-5 z-40 w-14 h-14 rounded-full bg-emerald-500 hover:bg-emerald-400 text-white flex items-center justify-center shadow-2xl transition">
+    <i data-lucide="message-circle" class="w-7 h-7"></i>
+  </a>
+
+  <!-- MODAL DE CHECKOUT -->
+  <div id="checkoutModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 p-4">
+    <div class="bg-nerd-card border border-violet-500/50 rounded-2xl max-w-md w-full p-6 relative">
+      <button onclick="fecharCheckout()" class="absolute top-4 right-4 text-slate-400 hover:text-white">
         <i data-lucide="x" class="w-5 h-5"></i>
       </button>
+      <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Assinatura Nerd Herd</span>
+      <h3 id="checkoutTitulo" class="text-2xl font-extrabold text-white mt-1">Plano</h3>
+      <p id="checkoutPreco" class="text-violet-400 font-bold text-lg mt-0.5">R$ 30,00</p>
 
-      <span class="text-xs font-bold uppercase tracking-wider text-cyan-400">Finalizar Assinatura</span>
-      <h3 id="modalPlanoTitulo" class="text-2xl font-extrabold mt-1">Plano Selecionado</h3>
-      <p id="modalPlanoValor" class="text-violet-400 font-bold text-lg mt-0.5">R$ 30,00</p>
-
-      <form onsubmit="enviarPedido(event)" class="mt-5 space-y-4">
+      <form onsubmit="enviarWhatsApp(event)" class="mt-5 space-y-4">
         <div>
           <label class="block text-xs font-semibold text-slate-300 mb-1">Seu Nome</label>
-          <input id="clienteNome" type="text" required placeholder="Ex: João Silva" class="w-full px-3.5 py-2.5 rounded-lg bg-nerd-dark border border-nerd-border text-white text-sm focus:outline-none focus:border-violet-500" />
+          <input id="nomeCliente" type="text" required placeholder="Digite seu nome" class="w-full px-3.5 py-2.5 rounded-lg bg-nerd-dark border border-nerd-border text-white text-sm" />
         </div>
         <div>
-          <label class="block text-xs font-semibold text-slate-300 mb-1">Dispositivo Principal</label>
-          <select id="clienteDispositivo" class="w-full px-3.5 py-2.5 rounded-lg bg-nerd-dark border border-nerd-border text-white text-sm focus:outline-none focus:border-violet-500">
-            <option>Smart TV (Samsung / LG / Android)</option>
-            <option>TV Box / Fire Stick / Mi Box</option>
-            <option>Celular (Android / iPhone)</option>
-            <option>Computador / Notebook</option>
+          <label class="block text-xs font-semibold text-slate-300 mb-1">Onde vai assistir?</label>
+          <select id="aparelhoCliente" class="w-full px-3.5 py-2.5 rounded-lg bg-nerd-dark border border-nerd-border text-white text-sm">
+            <option>Smart TV</option>
+            <option>TV Box</option>
+            <option>Celular</option>
+            <option>Notebook / PC</option>
           </select>
         </div>
-        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-violet-600 to-cyan-500 hover:opacity-95 text-white font-bold text-sm flex items-center justify-center gap-2 transition">
-          <i data-lucide="send" class="w-4 h-4"></i>
-          Continuar para Pagamento no WhatsApp
+        <button type="submit" class="w-full py-3.5 rounded-xl bg-gradient-to-r from-violet-600 to-cyan-500 text-white font-bold text-sm">
+          Continuar no WhatsApp
         </button>
-        <a href="https://alerquina.appm.live/t/c1a34715-840a-4fb7-b626-02db2de90c9a" target="_blank" rel="noopener noreferrer" class="w-full py-2.5 px-4 rounded-xl bg-cyan-950/50 hover:bg-cyan-900/50 border border-cyan-500/40 text-cyan-200 font-semibold text-xs flex items-center justify-center gap-2 transition">
-          <i data-lucide="sparkles" class="w-4 h-4 text-cyan-400"></i>
-          Ou gerar Teste Automático agora
-        </a>
       </form>
     </div>
   </div>
@@ -588,33 +400,33 @@
   <script>
     lucide.createIcons();
 
-    let planoAtual = '';
-    let valorAtual = '';
+    let planoSelecionado = '';
+    let precoSelecionado = '';
 
-    function selecionarPlano(plano, valor) {
-      planoAtual = plano;
-      valorAtual = valor;
-      document.getElementById('modalPlanoTitulo').textContent = plano;
-      document.getElementById('modalPlanoValor').textContent = valor;
+    function abrirCheckout(plano, preco) {
+      planoSelecionado = plano;
+      precoSelecionado = preco;
+      document.getElementById('checkoutTitulo').textContent = plano;
+      document.getElementById('checkoutPreco').textContent = preco;
       const modal = document.getElementById('checkoutModal');
       modal.classList.remove('hidden');
       modal.classList.add('flex');
     }
 
-    function fecharModal() {
+    function fecharCheckout() {
       const modal = document.getElementById('checkoutModal');
       modal.classList.add('hidden');
       modal.classList.remove('flex');
     }
 
-    function enviarPedido(e) {
+    function enviarWhatsApp(e) {
       e.preventDefault();
-      const nome = document.getElementById('clienteNome').value;
-      const disp = document.getElementById('clienteDispositivo').value;
-      const numeroWhatsApp = '5531920018414';
-      const texto = `Olá, Nerd Herd! Me chamo *${nome}*. Quero assinar o plano *${planoAtual}* (${valorAtual}) para usar em *${disp}*.`;
-      window.open(`https://wa.me/${numeroWhatsApp}?text=${encodeURIComponent(texto)}`, '_blank');
-      fecharModal();
+      const nome = document.getElementById('nomeCliente').value.trim();
+      const aparelho = document.getElementById('aparelhoCliente').value;
+      const numero = '5531920018414';
+      const msg = `Olá, Nerd Herd! Me chamo *${nome}*. Tenho interesse no *${planoSelecionado}* (${precoSelecionado}) para *${aparelho}*.`;
+      window.open(`https://wa.me/${numero}?text=${encodeURIComponent(msg)}`, '_blank');
+      fecharCheckout();
     }
   </script>
 </body>
